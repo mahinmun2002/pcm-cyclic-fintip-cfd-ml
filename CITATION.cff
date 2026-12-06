@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the published journal article below."
+title: "CFD-ML predictive modeling of PCM thermal charging-discharging behavior using differently designed finned in heat exchangers"
+authors:
+  - given-names: "Arup"
+    family-names: "Das"
+  - given-names: "Md. Sifat"
+    family-names: "Khan"
+  - given-names: "Mahin"
+    family-names: "Muntasim"
+  - given-names: "Syeda Tanjila"
+    family-names: "Sarwar"
+  - given-names: "Md. Maruful Islam"
+    family-names: "Arnob"
+  - given-names: "Suvro"
+    family-names: "Bhowmick"
+  - given-names: "Mohammad Rejaul"
+    family-names: "Haque"
+doi: "10.1016/j.applthermaleng.2026.132081"
+year: 2026
+url: "https://doi.org/10.1016/j.applthermaleng.2026.132081"
